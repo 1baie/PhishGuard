@@ -1,0 +1,11 @@
+﻿dnspython==2.8.0
+joblib==1.5.3
+openai==2.38.0
+pandas==3.0.3
+python-dotenv==1.2.2
+requests==2.34.2
+requests-file==3.0.1
+scikit-learn==1.9.0
+streamlit==1.58.0
+tldextract==5.3.1
+validators==0.35.0

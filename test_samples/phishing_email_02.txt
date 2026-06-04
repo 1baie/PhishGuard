@@ -1,0 +1,14 @@
+﻿# 示例2：PayPal钓鱼邮件
+From: paypal-security@paypa1.com
+Subject: 您的账户存在异常活动
+
+尊敬的PayPal用户，
+
+我们注意到您的账户有来自未知设备的登录尝试。
+为了保障您的资金安全，请立即完成身份验证：
+
+https://paypa1-secure.com/verify-account
+
+无视此邮件将导致账户限制。
+
+PayPal安全团队
